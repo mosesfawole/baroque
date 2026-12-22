@@ -19,5 +19,5 @@ export interface Character {
   description: string; // 2-3 sentence bio
   personality: string; // one sentence personality
   color: string; // accent color for their card
-  image?: string; // future use for real images
+  image?: string; // set automatically from public/characters/<id>.(webp|png|jpg)
 }

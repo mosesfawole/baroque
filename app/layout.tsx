@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
-import { Cinzel, Inter } from "next/font/google";
+import { Archivo, Bodoni_Moda } from "next/font/google";
 import "./globals.css";
 
-const cinzel = Cinzel({
+const display = Bodoni_Moda({
   subsets: ["latin"],
-  variable: "--font-cinzel",
-  weight: ["400", "600", "700", "900"],
+  variable: "--font-display",
+  style: ["normal", "italic"],
 });
 
-const inter = Inter({
+const body = Archivo({
   subsets: ["latin"],
-  variable: "--font-inter",
-  weight: ["300", "400", "500", "600"],
+  variable: "--font-body",
+  axes: ["wdth"],
 });
 
 export const metadata: Metadata = {
@@ -29,13 +29,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" className="scroll-smooth">
-      <body
-        className={`${cinzel.variable} ${inter.variable} font-body bg-baroque-black antialiased`}
-      >
+    <html lang="en" data-scroll-behavior="smooth" className={`${display.variable} ${body.variable}`}>
+      <body>
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-sm focus:bg-baroque-gold focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-baroque-black"
+          className="skip"
         >
           Skip to content
         </a>

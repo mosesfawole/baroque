@@ -1,35 +1,28 @@
-import CharacterGrid from "@/components/characters/CharacterGrid";
+import CrewRoll, { bountyOf } from "@/components/crew/CrewRoll";
 import Footer from "@/components/ui/Footer";
 import Navbar from "@/components/ui/Navbar";
-import PageTransition from "@/components/ui/PageTransition";
 import { strawHatCrew } from "@/data/strawhat";
+import { withImages } from "@/lib/images";
 
 export const metadata = {
   title: "Straw Hat Pirates",
-  description: "The crew that dismantled Baroque Works and liberated Alabasta.",
+  description: "The crew that brought down Baroque Works, ranked by bounty.",
 };
 
 export default function StrawHatPage() {
+  const crew = withImages(strawHatCrew);
+  const total = crew.reduce((sum, person) => sum + bountyOf(person), 0);
   return (
-    <PageTransition>
+    <>
       <Navbar />
-      <main id="main-content">
-        <CharacterGrid
-          characters={strawHatCrew}
-          title="The Crew"
-          subtitle="Luffy's crew turns rebellion into liberation, matching Baroque Works with nerve, loyalty, and wildly different kinds of strength."
-          intro="This side of the archive tracks the force that broke Crocodile's plans apart. Every Straw Hat profile is framed as part of a shared crew story, not just an individual spotlight."
-          label="Straw Hat Register"
-          accentColor="#c42b2b"
-          facts={[
-            { value: "9", label: "Crew profiles" },
-            { value: "1", label: "Captain's vow" },
-            { value: "∞", label: "Unshaken resolve" },
-          ]}
-          dark={false}
-        />
+      <main id="main-content" className="deck">
+        <header className="page-head wrap">
+          <h1 className="shout">Nothing to hide</h1>
+          <p>Ten people, real names, known to the whole world. Together they are worth {total.toLocaleString("en-US")} Berries.</p>
+        </header>
+        <div className="wrap"><CrewRoll characters={crew} /></div>
       </main>
       <Footer />
-    </PageTransition>
+    </>
   );
 }

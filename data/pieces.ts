@@ -1,0 +1,22 @@
+/** Name, one-line idea and touch hint for each original 3D figure. */
+export const pieces: Record<string, { title: string; note: string; power: string }> = {
+  "mr-0": { title: "The Man of Sand", note: "Solid only when he wants to be.", power: "Hold him to turn him to sand." },
+  "mr-1": { title: "The Steel Body", note: "Any part of him can be a blade.", power: "Touch him anywhere and blades come out." },
+  "miss-doublefinger": { title: "The Thorned Lady", note: "Hair, hem and fingertips, all needles.", power: "Touch her anywhere and thorns come out." },
+  "mr-2": { title: "The Copycat", note: "Anyone he has met, he can become.", power: "Hold him and he turns into someone else." },
+  "mr-3": { title: "The Candle Maker", note: "Soft wax one moment, hard as steel the next.", power: "Hold him to melt him down." },
+  "miss-valentines-day": { title: "The Weightless Lady", note: "Light as a feather, until she lands.", power: "Hold her to float, then let go." },
+  "mr-4": { title: "The Pitcher", note: "Slow hands, short fuses.", power: "Hold him and he starts pitching." },
+  "miss-merry-christmas": { title: "The Digger", note: "The floor is only a suggestion.", power: "Hold her and she goes underground." },
+  "mr-5": { title: "The Living Bomb", note: "Every part of him can go off.", power: "Touch him anywhere to set off a blast." },
+  luffy: { title: "The Rubber Captain", note: "Stretch him as far as you like. He snaps back.", power: "Pull any part of him." },
+  zoro: { title: "Three Blades", note: "One swordsman, three swords.", power: "Swipe across him to cut the air." },
+  nami: { title: "The Storm Caller", note: "The weather does what she tells it.", power: "Touch her to call down lightning." },
+  usopp: { title: "The Seed Sniper", note: "Small seeds, big surprises.", power: "Touch him anywhere to grow plants." },
+  sanji: { title: "The Burning Kick", note: "He keeps his hands for cooking.", power: "Hold him and his kick catches fire." },
+  chopper: { title: "The Little Doctor", note: "Small until somebody needs help.", power: "Hold him to make him grow." },
+  robin: { title: "The Blooming Reader", note: "A helping hand, anywhere she likes.", power: "Touch her anywhere and arms bloom." },
+  franky: { title: "The Shipwright Machine", note: "There is always one more gadget.", power: "Hold him to open everything up." },
+  brook: { title: "The Wandering Soul", note: "His body rests. His spirit does not.", power: "Hold him and his soul floats out." },
+  jinbe: { title: "The Tide Fighter", note: "One strike, carried through water.", power: "Touch him and drag to move the water." },
+};

@@ -9,10 +9,10 @@ export const strawHatCrew: Character[] = [
     role: "Captain",
     bounty: "3,000,000,000 Berries",
     ability: {
-      name: "Gomu Gomu no Mi (Hito Hito no Mi Model: Nika)",
-      type: "Paramecia",
+      name: "Gomu Gomu no Mi (Hito Hito no Mi, Model: Nika)",
+      type: "Zoan",
       description:
-        "Makes the user's body rubber with the true power being the Mythical Zoan fruit of the Sun God Nika — granting limitless freedom in combat, Gear transformations, and the power to make those around him smile.",
+        "Gives the user a rubber body. Long believed to be a Paramecia, it is really a Mythical Zoan tied to the Sun God Nika. Its awakening lets Luffy fight with almost cartoon-like freedom.",
     },
     description:
       "The captain of the Straw Hat Pirates and the man who will become King of the Pirates. Luffy's incredible strength comes not just from his Devil Fruit but from his unshakeable will and the love he has for his crew.",
@@ -25,7 +25,7 @@ export const strawHatCrew: Character[] = [
     name: "Roronoa Zoro",
     codename: "Pirate Hunter",
     faction: "strawhat",
-    role: "First Mate — Swordsman",
+    role: "Combatant — Swordsman",
     bounty: "1,111,000,000 Berries",
     ability: {
       name: "Santoryu — Three Sword Style",
@@ -47,13 +47,13 @@ export const strawHatCrew: Character[] = [
     role: "Navigator",
     bounty: "366,000,000 Berries",
     ability: {
-      name: "Clima-Tact",
+      name: "Clima-Tact and Zeus",
       type: "None",
       description:
-        "A staff weapon that controls weather through science and Sorcery Clima-Tact upgrades. Can generate lightning bolts, create mirages, control wind and rain, and produce thunderclouds with devastating power.",
+        "A staff that creates and controls weather, now joined by the living thundercloud Zeus. Can generate lightning bolts, create mirages, control wind and rain, and produce thunderclouds with devastating power.",
     },
     description:
-      "The Straw Hats' brilliant navigator and cartographer, Nami has charted a complete map of the entire world. Born under tragic circumstances, she fought to free her village and now sails freely toward her dream.",
+      "The Straw Hats' brilliant navigator and cartographer, Nami dreams of drawing a complete map of the world. She spent years working for the pirate Arlong to buy back her village, until the Straw Hats defeated him and set it free.",
     personality:
       "Shrewd and fierce — she hides her deep compassion behind practicality.",
     color: "#e8a020",
@@ -61,15 +61,15 @@ export const strawHatCrew: Character[] = [
   {
     id: "usopp",
     name: "Usopp",
-    codename: "Sogeking",
+    codename: "God Usopp",
     faction: "strawhat",
     role: "Sniper",
     bounty: "500,000,000 Berries",
     ability: {
-      name: "Observation Haki + Kabuto Slingshot",
+      name: "Kabuto Slingshot and Pop Greens",
       type: "None",
       description:
-        "A master sniper with extraordinary long-range accuracy and an awakened Observation Haki that sees slightly into the future. His Pop Greens arsenal creates plants and traps from seeds.",
+        "A master sniper with extraordinary long-range accuracy. His Pop Green seeds burst into fighting plants and traps, and his Observation Haki lets him sense people from far away.",
     },
     description:
       "The self-proclaimed brave warrior of the sea, Usopp is a talented sniper and inventor who overcame his own cowardice to become a true hero. His lies have a habit of becoming reality.",
@@ -88,7 +88,7 @@ export const strawHatCrew: Character[] = [
       name: "Ifrit Jambe — Diable Jambe",
       type: "None",
       description:
-        "A kick-based martial art that ignites the legs to create scorching heat attacks. Sanji's genetic enhancements as a Vinsmoke child give him an exoskeleton, superhuman speed, and Raid Suit capabilities.",
+        "A kick-based martial art that ignites the legs to create scorching heat attacks. Ifrit Jambe, its blue-flamed form, appeared in Wano once his Vinsmoke genes awakened and hardened his body.",
     },
     description:
       "The Straw Hats' chef and one of their strongest fighters, Sanji swore never to use his hands in battle to protect them for cooking. His dream is to find the All Blue — a legendary sea where all the world's fish gather.",
@@ -129,7 +129,7 @@ export const strawHatCrew: Character[] = [
         "Allows the user to sprout copies of their body parts — arms, legs, eyes — on any surface including other people's bodies. Can create giant limbs for devastating strikes.",
     },
     description:
-      "The sole survivor of the destroyed island of Ohara, Robin carries the last knowledge of how to read the Poneglyphs — the ancient stones that tell the true history of the world. She joined the Straw Hats after Luffy refused to let her die.",
+      "Robin was Crocodile's vice president at Baroque Works, under the name Miss All Sunday, before she joined the Straw Hats. A survivor of the destroyed island of Ohara, she can read the Poneglyphs, the ancient stones that record the world's lost history.",
     personality:
       "Calm and introspective — she carries centuries of history on her quiet shoulders.",
     color: "#4a2c6b",
@@ -137,18 +137,18 @@ export const strawHatCrew: Character[] = [
   {
     id: "franky",
     name: "Franky",
-    codename: "Cyborg",
+    codename: "Iron Man",
     faction: "strawhat",
     role: "Shipwright",
     bounty: "394,000,000 Berries",
     ability: {
-      name: "Cyborg Body — Franky Shogun",
+      name: "Cyborg Body and General Franky",
       type: "None",
       description:
-        "A self-modified cyborg body powered by cola, featuring built-in weapons including the Franky Cannon, Fresh Fire, and the ability to pilot a giant mech built from Kairoseki.",
+        "A self-modified cyborg body powered by cola, with built-in weapons such as Strong Right, Fresh Fire, and Radical Beam. He also pilots General Franky, a giant robot made of Wapometal.",
     },
     description:
-      "The Straw Hats' shipwright who built the Thousand Sunny — the crew's beloved ship — as an apology for an old mistake. Franky remade his own body into a weapon to protect the people he loves.",
+      "The Straw Hats' shipwright who built the Thousand Sunny. He bought its rare Adam Wood with money his gang had stolen from the crew. He rebuilt his own body from scrap after being hit by a sea train.",
     personality:
       "Loudly emotional and endlessly creative — he pours his soul into everything he builds.",
     color: "#1a5c8b",
@@ -167,9 +167,28 @@ export const strawHatCrew: Character[] = [
         "Grants the user a second life after death. Mastery of the fruit allows Brook to manifest his soul outside his body, freeze enemies with the cold of the underworld, and cut at a spiritual level.",
     },
     description:
-      "A skeleton who came back to life after wandering alone for 50 years, Brook joins the Straw Hats to finally fulfill a promise to a friend — to return and tell her that he made it. His music carries the weight of that half-century of loneliness.",
+      "A living skeleton who drifted alone for decades after his crew died. Brook joined the Straw Hats to keep a promise the Rumbar Pirates made 50 years ago: to return to Laboon, the whale still waiting for them at the start of the Grand Line.",
     personality:
       "Joyful and melancholic in equal measure — his laughter hides a profound longing.",
     color: "#3a3a5c",
+  },
+  {
+    id: "jinbe",
+    name: "Jinbe",
+    codename: "Knight of the Sea",
+    faction: "strawhat",
+    role: "Helmsman",
+    bounty: "1,100,000,000 Berries",
+    ability: {
+      name: "Fish-Man Karate",
+      type: "None",
+      description:
+        "A martial art that strikes through water, including the moisture in the air and in an opponent's body. Jinbe is one of its greatest masters and grows even stronger in the sea.",
+    },
+    description:
+      "A whale shark fish-man and former Warlord of the Sea who captained the Sun Pirates. Jinbe fought beside Luffy at Marineford and later joined the crew as its helmsman.",
+    personality:
+      "Steady and honorable — he keeps his word, whatever it costs him.",
+    color: "#2f6f8f",
   },
 ];
